@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #faf7f2;
+  --color-linen: #f2ede4;
+  --color-sand: #e6ded2;
+  --color-walnut: #1e1915;
+  --color-walnut-soft: #2e2620;
+  --color-stone: #685e54;
+  --color-teak: #9a5a32;
+  --color-teak-dark: #7c4625;
+  --color-brass: #c2a26d;
+  --color-whatsapp: #1f6e4a;
+  --color-whatsapp-dark: #165438;
+  --font-serif: var(--font-display), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-body), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  --font-display: "Playfair Display";
+  --font-body: "Plus Jakarta Sans";
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf7f2;
+  color: #1e1915;
+  font-family: var(--font-body), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, "Times New Roman", serif;
+}
+
+/* Crisp subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f2ede4;
+}
+::-webkit-scrollbar-thumb {
+  background: #c8beaf;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9a5a32;
+}
